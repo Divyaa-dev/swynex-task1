@@ -1,0 +1,4 @@
+asset,owner,services_seen,total_events,high,medium,low,source_event_ids
+LAB-01,Not supplied,Consultation; Installation,8,3,3,2,EVENT-0003; EVENT-0014; EVENT-0016; EVENT-0017; EVENT-0019; EVENT-0021; EVENT-0023; EVENT-0024
+LAB-02,Not supplied,Consultation; Installation; Repair,10,4,0,6,EVENT-0001; EVENT-0002; EVENT-0004; EVENT-0009; EVENT-0010; EVENT-0013; EVENT-0015; EVENT-0018; EVENT-0020; EVENT-0022
+LAB-03,Not supplied,Installation; Repair,6,3,1,2,EVENT-0005; EVENT-0006; EVENT-0007; EVENT-0008; EVENT-0011; EVENT-0012

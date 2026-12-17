@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,OK: 24 records -> 3 assets,OK: 24 records -> 3 assets,pass,tests/test-log.txt [T01]
+T02,Missing or empty input,Rejected: missing asset,ERROR: line 2: missing asset,pass,tests/test-log.txt [T02]
+T03,Constraint violation,Rejected: invalid severity,ERROR: line 2: invalid severity 'critical',pass,tests/test-log.txt [T03]

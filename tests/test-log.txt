@@ -1,0 +1,11 @@
+[T01] python scripts/build_register.py input/practice-data.csv output/asset-register.csv
+  output: OK: 24 records -> 3 assets
+  exit code: 0
+
+[T02] python scripts/build_register.py tests/T02_synthetic_missing_asset.csv tests/T02_out.csv
+  output: ERROR: line 2: missing asset
+  exit code: 1
+
+[T03] python scripts/build_register.py tests/T03_synthetic_bad_severity.csv tests/T03_out.csv
+  output: ERROR: line 2: invalid severity 'critical'
+  exit code: 1

@@ -1,0 +1,2 @@
+event_id,asset,service,severity,event_type,decision
+SYN-0002,LAB-01,Repair,critical,login,allow
